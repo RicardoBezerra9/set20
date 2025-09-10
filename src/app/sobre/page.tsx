@@ -1,0 +1,1 @@
+export default function Page(){return(<div className='container py-10'><h1 className='text-2xl font-bold'>Sobre</h1><p className='mt-2'>Delivery oficial Baterias ON. Entrega e instalação em até 50 minutos.</p></div>)}

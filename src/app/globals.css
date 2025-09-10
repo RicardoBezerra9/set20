@@ -1,0 +1,9 @@
+
+@tailwind base;@tailwind components;@tailwind utilities;
+html,body{min-height:100%;background:#fff;color:#232B3A}
+.container{max-width:1200px;margin:0 auto;padding:0 16px}
+.badge{ @apply rounded-full bg-brandOrange text-white font-bold text-sm flex items-center justify-center; }
+.cta{ @apply h-12 px-6 rounded-[12px] font-bold uppercase; }
+.card{ @apply rounded-[12px] border border-gray-200 shadow-sm bg-white; }
+.dotted{@apply border-b border-dotted border-gray-300 inline-block}
+.icon-pill{ @apply w-8 h-8 rounded-full bg-brandBlue text-white flex items-center justify-center; }

@@ -1,0 +1,7 @@
+
+export const Pin = ()=> (<span dangerouslySetInnerHTML={__html:`<svg viewBox="0 0 24 24" class="w-5 h-5 text-brandBlue"><path fill="currentColor" d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7Zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5Z"/></svg>`}/>)
+export const Car = ()=> (<span dangerouslySetInnerHTML={__html:`<svg viewBox="0 0 24 24" class="w-5 h-5 text-brandBlue"><path fill="currentColor" d="M5 11l1-3a3 3 0 0 1 3-2h6a3 3 0 0 1 3 2l1 3h1a1 1 0 0 1 1 1v5h-2v1a1 1 0 0 1-1 1h-2a1 1 0 0 1-1-1v-1H8v1a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1v-1H2v-5a1 1 0 0 1 1-1h2Zm2.5 5A1.5 1.5 0 1 0 9 14.5 1.5 1.5 0 0 0 7.5 16Zm9 0A1.5 1.5 0 1 0 18 14.5 1.5 1.5 0 0 0 16.5 16Z"/></svg>`}/>)
+export const Truck = ()=> (<span dangerouslySetInnerHTML={__html:`<svg viewBox="0 0 24 24" class="w-5 h-5 text-brandBlue"><path fill="currentColor" d="M3 4h11v10h2l3-4h2v8h-2a2 2 0 1 1-4 0H9a2 2 0 1 1-4 0H3V4Zm14 10h1.5L20 12h-1l-2 2Z"/></svg>`}/>)
+export const Pay = ()=> (<span dangerouslySetInnerHTML={__html:`<svg viewBox="0 0 24 24" class="w-5 h-5 text-brandBlue"><path fill="currentColor" d="M3 5h18v14H3V5Zm2 3v2h14V8H5Zm0 5h6v3H5v-3Z"/></svg>`}/>)
+export const Shield = ()=> (<span dangerouslySetInnerHTML={__html:`<svg viewBox="0 0 24 24" class="w-5 h-5 text-brandBlue"><path fill="currentColor" d="M12 2 4 6v6c0 5 3.8 9.4 8 10 4.2-.6 8-5 8-10V6l-8-4Z"/></svg>`}/>)
+export const Arrow = ()=> (<span dangerouslySetInnerHTML={__html:`<svg viewBox="0 0 24 24" class="w-5 h-5"><path fill="currentColor" d="M5 12h10l-4-4 1.4-1.4L19.8 12l-7.4 5.4L11 16l4-4H5z"/></svg>`}/>)

@@ -1,0 +1,17 @@
+[
+  {
+    "id": "sp-sao-paulo",
+    "name": "São Paulo, SP",
+    "active": true
+  },
+  {
+    "id": "rj-rio",
+    "name": "Rio de Janeiro, RJ",
+    "active": false
+  },
+  {
+    "id": "pb-campina-grande",
+    "name": "Campina Grande, PB",
+    "active": true
+  }
+]

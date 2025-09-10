@@ -1,0 +1,1 @@
+export default function Page(){return(<div className='container py-10'><h1 className='text-2xl font-bold'>Contato</h1></div>)}
